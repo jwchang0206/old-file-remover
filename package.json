@@ -12,6 +12,6 @@
   "dependencies": {
     "@ronomon/utimes": "^2.3.1",
     "bluebird": "^3.5.3",
-    "rimraf": "^2.6.3"
+    "rimraf": "^6.1.3"
   }
 }
